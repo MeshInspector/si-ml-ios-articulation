@@ -1,0 +1,14 @@
+*
+!Dockerfile
+!requirements.txt
+!requirements-torch.txt
+!__init__.py
+!_defaults.py
+!schemas.py
+!lambda_handler.py
+!service.py
+!runtime/
+!runtime/*.py
+!model_assets/
+!model_assets/**
+**/__pycache__/

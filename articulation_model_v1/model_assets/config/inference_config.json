@@ -1,0 +1,27 @@
+{
+  "format_version": 1,
+  "architecture": {
+    "backbone": "resnet34",
+    "pool_size": 4,
+    "shared_dim": 512,
+    "hidden_dim": 256,
+    "rotation_representation": "quaternion"
+  },
+  "channel_names": [
+    "upper_depth",
+    "lower_depth",
+    "upper_mask",
+    "lower_mask"
+  ],
+  "depth_scale_mm": 15.0,
+  "translation_scale_mm": 10.0,
+  "projection": {
+    "bits_per_channel": 16,
+    "height": 640,
+    "width": 640,
+    "max_level": 65535,
+    "level_stride": 32,
+    "mm_per_level": 0.014655593782663345,
+    "origin_z_mm": 15.0
+  }
+}

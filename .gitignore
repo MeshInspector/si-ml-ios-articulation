@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.private/
+artifacts/
+*.egg-info/
+/.github/workflows/tests.yml
+/pytest.ini
+/tests/
+/articulation_model_v1/tests/
+/articulation_model_v2/tests/
+
+# Git LFS hooks land here when a tool passes core.hooksPath=/dev/null on Windows.
+/dev/
+.idea
+CLAUDE.md
+
+# Terraform. .terraform.lock.hcl IS committed.
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
+terraform.tfvars
+*.auto.tfvars
+crash.log

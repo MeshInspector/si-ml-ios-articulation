@@ -1,0 +1,8 @@
+{
+  "id": "articulation_model_v1",
+  "checkpoint_sha256": "e7d05ee5924beda3636861be73c04c6a16c849e1fdaf6f7a2caa015eb71ef7a9",
+  "config_sha256": "4a701205ce416afa9ed8ccfc0b8a5cbadcde7c571a3dbbe61582bec3d2dabc9d",
+  "export_torch_version": "2.8.0+cu128",
+  "precision": "fp32",
+  "device": "cpu"
+}

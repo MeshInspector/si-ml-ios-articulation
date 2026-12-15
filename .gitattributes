@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.pt binary
+*.png binary
+
+articulation_model_v1/model_assets/checkpoints/*.pt filter=lfs diff=lfs merge=lfs -text
+articulation_model_v2/model_assets/checkpoints/*.pt filter=lfs diff=lfs merge=lfs -text

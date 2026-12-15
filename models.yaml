@@ -1,0 +1,15 @@
+default_by_type:
+  articulation: articulation_model_v2
+
+models:
+  - variant: articulation_model_v1
+    type: articulation
+    name: "IOS Jaw Articulation v1"
+    description: "ResNet34 rigid transform of the upper jaw from paired 640x640 occlusal depth maps."
+    deprecated: true
+
+  - variant: articulation_model_v2
+    type: articulation
+    name: "IOS Jaw Articulation v2"
+    description: "Dual-jaw ResNet34 with convolutional interaction and physical XY encoding."
+    deprecated: false

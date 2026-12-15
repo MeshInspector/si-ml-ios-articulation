@@ -1,0 +1,41 @@
+{
+  "format_version": 2,
+  "architecture": {
+    "type": "dual_jaw_conv_xy",
+    "backbone": "resnet34",
+    "stride16_channels": 256,
+    "stride32_input_channels": 512,
+    "interaction_dim": 256,
+    "pooling": "spatial_masked_avg",
+    "pool_size": 4,
+    "shared_dim": 512,
+    "hidden_dim": 256,
+    "rotation_representation": "quaternion",
+    "xy_mlp": [
+      2,
+      64,
+      256
+    ]
+  },
+  "channel_names": [
+    "upper_depth",
+    "lower_depth",
+    "upper_mask",
+    "lower_mask"
+  ],
+  "depth_scale_mm": 15.0,
+  "xy_scale_mm": 41.6,
+  "translation_scale_mm": 10.0,
+  "projection": {
+    "bits_per_channel": 16,
+    "height": 640,
+    "width": 640,
+    "max_level": 65535,
+    "level_stride": 32,
+    "mm_per_level": 0.014655593782663345,
+    "mm_per_pixel": 0.12999999523162842,
+    "origin_x_mm": 41.599998474121094,
+    "origin_y_mm": 41.599998474121094,
+    "origin_z_mm": 15.0
+  }
+}
